@@ -10,13 +10,17 @@
 
 The general rule we follow is "Visual Studio defaults".
 
-1. We use Allman style braces, where each brace begins on a new line. A single line statement block can go without braces but the block must be properly indented on its own line and it must not be nested in other statement blocks that use.
+1. We use Allman style braces, where each brace begins on a new line. A single line statement block can go without braces but the block must be properly indented on its own line and it must not be nested in other statement blocks that use. For example the following is allowed:
+
+foreach(var item in collection)
+      // statements
+
 2. We use four spaces of indentation (no tabs).
-3. We use _camelCase private members and use readonly where possible. We DO NOT use prefixes for instance fields.
+3. We use camelCase private members. We DO NOT use prefixes for instance fields.
 4. We always specify the visibility, even if it's the default (i.e. private string foo not string foo).
-5. Namespace imports should be specified at the top of the file, outside of namespace declarations and should be sorted alphabetically, with `System. namespaces at the top and blank lines between different top level groups.
+5. Namespace imports should be specified at the top of the file, outside of namespace declarations and should be sorted alphabetically. Use Remove and Sort function of Visual Studio.
 6. Avoid more than one empty line at any time. For example, do not have two blank lines between members of a type.
 7. If a file happens to differ in style from these guidelines we will ask you to correct it.
-8. We only use var when it's obvious what the variable type is (i.e. var stream = new FileStream(...) not var stream = OpenStandardInput()). But we generally prefer using strongly typed variables.
+8. We only use var when it's obvious what the variable type is (i.e. var stream = new MemoryStream() not var stream = GetStream()). But we generally prefer using strongly typed variables.
 9. We use language keywords instead of BCL types (i.e. int, string, float instead of Int32, String, Single, etc) for type references. For method calls we use the BCL types (i.e. Int32.Parse instead of int.Parse). 
 10. We use PascalCasing to name all our constant local variables and fields. 
