@@ -3,12 +3,13 @@
 1. Make sure that there is a corresponding issue for your change first. If there is none, create one.
 2. Create a fork in GitHub.
 3. Create a branch off the master branch. Name it something that makes sense (for example issue1). This makes it easy for everyone to figure out what the branch is used for.
-4. Commit your changes and push your changes to GitHub.
-5. Create a pull request against the origin's master branch.
+4. Log the changes you made in the CHANGELOG file, following the specified rules.
+5. Commit your changes and push your changes to GitHub.
+6. Create a pull request against the origin's master branch.
 
 # C# Coding Style
 
-The general rules we follow are"Visual Studio defaults".
+The general rules we follow are "Visual Studio defaults".
 
 1. We use Allman style braces, where each brace begins on a new line. A single line statement block can go without braces but the block must be properly indented on its own line and it must not be nested in other statement blocks that use. For example the following is allowed:
 
@@ -26,3 +27,37 @@ foreach(var item in collection)
 8. We use language keywords instead of BCL types (i.e. int, string, float instead of Int32, String, Single, etc) for type references. For method calls we use the BCL types (i.e. Int32.Parse instead of int.Parse). 
 9. We use PascalCasing to name all our constant local variables and fields. 
 10. If a file differs in style from these guidelines we will ask you to correct it.
+
+# Logging changes
+
+To make it easy tracking what has changed in every version of the application, we have included the CHANGELOG file. WE follow a small set of rules when logging the changes to the file.
+
+## Keywords
+There are several keywords that we use to identify the type of the change that has been made:
+
+- ADDED (if a component has been added: a functionality, a new database implementation and etc.). Do not use this keyword to indicate a new file.
+- CHANGED (if something important has been changed: an implementation, an interface and etc.).
+- FIXED (if an issue has been fixed).
+- IMPROVED (if something has been improved: an implementation, a class architecture and etc.).
+- REMOVED (if something has been removed).
+- UPDATED (if something has been updated: usually a database binary).
+
+The keywords are in an alphabetical order and we use them in the CHANGELOG in the same way.
+
+## File structure
+
+The changelog for a specific version beggins with the following header:
+
+`ver. X.X.X (unreleased/released)`
+
+After that follow the keywords indicating the changes (in alphabetical order).
+```
+ADDED
+CHANGED 
+FIXED
+IMPROVED
+REMOVED 
+UPDATED 
+```
+
+It is not nessasary for every keyword to persist. Sometimes the changes do not include all of the specified types.
