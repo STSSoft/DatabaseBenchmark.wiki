@@ -1,4 +1,4 @@
-# General contribution rules
+# General rules
 
 1. Make sure that there is a corresponding issue for your change first. If there is none, create one.
 2. Create a fork in GitHub.
