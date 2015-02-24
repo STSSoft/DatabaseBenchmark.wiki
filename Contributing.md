@@ -20,7 +20,7 @@ foreach(var item in collection)
 4. We always specify the visibility, even if it's the default (i.e. private string foo not string foo).
 5. Namespace imports should be specified at the top of the file, outside of namespace declarations and should be sorted alphabetically. Use Remove and Sort function of Visual Studio.
 6. Avoid more than one empty line at any time. For example, do not have two blank lines between members of a type.
-7. If a file happens to differ in style from these guidelines we will ask you to correct it.
-8. We only use var when it's obvious what the variable type is (i.e. var stream = new MemoryStream() not var stream = GetStream()). But we generally prefer using strongly typed variables.
-9. We use language keywords instead of BCL types (i.e. int, string, float instead of Int32, String, Single, etc) for type references. For method calls we use the BCL types (i.e. Int32.Parse instead of int.Parse). 
-10. We use PascalCasing to name all our constant local variables and fields. 
+7. We only use var when it's obvious what the variable type is (i.e. var stream = new MemoryStream() not var stream = GetStream()). But we generally prefer using strongly typed variables.
+8. We use language keywords instead of BCL types (i.e. int, string, float instead of Int32, String, Single, etc) for type references. For method calls we use the BCL types (i.e. Int32.Parse instead of int.Parse). 
+9. We use PascalCasing to name all our constant local variables and fields. 
+10. If a file differs in style from these guidelines we will ask you to correct it.
