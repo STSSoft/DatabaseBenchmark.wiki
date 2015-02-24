@@ -35,12 +35,12 @@ To make it easy tracking what has changed in every version of the application, w
 ## Keywords
 There are several keywords that we use to identify the type of the change that has been made:
 
-- ADDED (if a component has been added: a functionality, a new database implementation and etc.). Do not use this keyword to indicate a new file.
-- CHANGED (if something important has been changed: an implementation, an interface and etc.).
-- FIXED (if an issue has been fixed).
-- IMPROVED (if something has been improved: an implementation, a class architecture and etc.).
-- REMOVED (if something has been removed).
-- UPDATED (if something has been updated: usually a database binary).
+* ADDED - something has been added(a functionality, a new database implementation and etc.). Do not use this keyword just to indicate that a new file has been added.
+* CHANGED - something important has been changed (an implementation, an interface and etc.).
+* FIXED - an issue has been fixed.
+* IMPROVED - something has been improved (an implementation, a class architecture and etc.).
+* REMOVED - something has been removed.
+* UPDATED - something has been updated(usually a database binary).
 
 The keywords are in an alphabetical order and we use them in the CHANGELOG in the same way.
 
