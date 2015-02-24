@@ -18,6 +18,5 @@ The general rule we follow is "Visual Studio defaults".
 6. Avoid more than one empty line at any time. For example, do not have two blank lines between members of a type.
 7. If a file happens to differ in style from these guidelines we will ask you to correct it.
 8. We only use var when it's obvious what the variable type is (i.e. var stream = new FileStream(...) not var stream = OpenStandardInput()). But we generally prefer using strongly typed variables.
-9. We use language keywords instead of BCL types (i.e. int, string, float instead of Int32, String, Single, etc) for type references. For method calls we use the BCL types (i.e. Int32.Parse instead of int32.Parse). 
-10. We use PascalCasing to name all our constant local variables and fields. The only exception is for interop code where the constant value should exactly match the name and value of the code you are calling via interop.
-11. We have provided a Visual Studio 2013 vssettings file (corefx.vssettings) at the root of the corefx repository, enabling C# auto-formatting conforming to the above guidelines. Note that rules 7 and 8 are not covered by the vssettings, since these are not rules currently supported by VS formatting.
+9. We use language keywords instead of BCL types (i.e. int, string, float instead of Int32, String, Single, etc) for type references. For method calls we use the BCL types (i.e. Int32.Parse instead of int.Parse). 
+10. We use PascalCasing to name all our constant local variables and fields. 
