@@ -8,14 +8,14 @@
 
 # C# Coding Style
 
-The general rule we follow is "Visual Studio defaults".
+The general rules we follow are"Visual Studio defaults".
 
 1. We use Allman style braces, where each brace begins on a new line. A single line statement block can go without braces but the block must be properly indented on its own line and it must not be nested in other statement blocks that use. For example the following is allowed:
 
-`foreach(var item in collection)`
-
-***
-      `// statements`
+```C#
+foreach(var item in collection)
+    Console.WriteLine(item.ToString());
+```
 
 2. We use four spaces of indentation (no tabs).
 3. We use camelCase private members. We DO NOT use prefixes for instance fields.
