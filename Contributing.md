@@ -1,3 +1,12 @@
+# Cloning the repository
+Because Database Benchmark depends on several submodules, the easiest way to clone the repository as well as all of the submodules is with the following command in Git:
+
+```Shell
+git clone --recursive "path/to/repo" 
+```
+
+The command will clone this repository, as well as all submodules and their submodules recursively.
+
 # General rules
 
 1. Make sure that there is a corresponding issue for your change first. If there is none, create one.
